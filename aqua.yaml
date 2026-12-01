@@ -13,6 +13,6 @@ packages:
   - name: evilmartians/lefthook@v2.2.4
   - name: koalaman/shellcheck@v0.11.0
   - name: mvdan/sh@v3.14.1
-  - name: crate-ci/typos@v1.52.2
+  - name: crate-ci/typos@v1.53.0
   - name: suzuki-shunsuke/ghatm@v1.0.1
   - name: rhysd/actionlint@v1.7.12
